@@ -1,0 +1,175 @@
+{
+  "counts": {
+    "train": 16,
+    "validation": 8,
+    "test": 8
+  },
+  "selection_metric": "validation MSE_kPa2",
+  "candidates": [
+    {
+      "model": "Sabit ortalama",
+      "train": {
+        "MAE_kPa": 10.051828771909937,
+        "MSE_kPa2": 141.46716634526,
+        "RMSE_kPa": 11.893997071853516
+      },
+      "validation": {
+        "MAE_kPa": 12.20952722974348,
+        "MSE_kPa2": 185.71475661307565,
+        "RMSE_kPa": 13.627720154636124
+      }
+    },
+    {
+      "model": "En küçük kareler",
+      "train": {
+        "MAE_kPa": 2.601398087619887,
+        "MSE_kPa2": 10.992317094098311,
+        "RMSE_kPa": 3.315466346398092
+      },
+      "validation": {
+        "MAE_kPa": 2.9411269875957746,
+        "MSE_kPa2": 10.538088818419748,
+        "RMSE_kPa": 3.2462422612029047
+      }
+    },
+    {
+      "model": "Ridge λ=0.01",
+      "train": {
+        "MAE_kPa": 2.5994678826736033,
+        "MSE_kPa2": 11.007486712779741,
+        "RMSE_kPa": 3.317753262793926
+      },
+      "validation": {
+        "MAE_kPa": 2.9064657493804136,
+        "MSE_kPa2": 10.488235569935103,
+        "RMSE_kPa": 3.2385545494765258
+      }
+    },
+    {
+      "model": "Ridge λ=0.1",
+      "train": {
+        "MAE_kPa": 2.5812577340990037,
+        "MSE_kPa2": 12.247204099699614,
+        "RMSE_kPa": 3.499600562878514
+      },
+      "validation": {
+        "MAE_kPa": 2.9290075860478835,
+        "MSE_kPa2": 11.543077419215392,
+        "RMSE_kPa": 3.3975104737462387
+      }
+    },
+    {
+      "model": "Ridge λ=1",
+      "train": {
+        "MAE_kPa": 5.312016739996249,
+        "MSE_kPa2": 45.95836050335991,
+        "RMSE_kPa": 6.7792595837126575
+      },
+      "validation": {
+        "MAE_kPa": 6.406784727243325,
+        "MSE_kPa2": 54.27034469048689,
+        "RMSE_kPa": 7.3668408894509785
+      }
+    },
+    {
+      "model": "Lasso λ=0.1",
+      "train": {
+        "MAE_kPa": 2.614353726703481,
+        "MSE_kPa2": 11.016095064205917,
+        "RMSE_kPa": 3.3190503256512875
+      },
+      "validation": {
+        "MAE_kPa": 2.8738845912539013,
+        "MSE_kPa2": 10.286919341775999,
+        "RMSE_kPa": 3.2073227685682024
+      }
+    }
+  ],
+  "selected_model": "Lasso λ=0.1",
+  "refit_on_train_plus_validation": false,
+  "test_selected": {
+    "MAE_kPa": 2.836411768921484,
+    "MSE_kPa2": 13.060513708419684,
+    "RMSE_kPa": 3.6139332739301766
+  },
+  "test_baseline": {
+    "MAE_kPa": 11.12308781560628,
+    "MSE_kPa2": 146.75062488183977,
+    "RMSE_kPa": 12.114067231192
+  },
+  "test_rows": [
+    {
+      "voltage_V": 1.671042182539,
+      "temperature_delta_C": 6.335931186897,
+      "target_kPa": 39.422970037719,
+      "prediction_kPa": 47.03577965949294
+    },
+    {
+      "voltage_V": 2.381462006719,
+      "temperature_delta_C": 5.957563623591,
+      "target_kPa": 61.961342127219,
+      "prediction_kPa": 60.6169113557063
+    },
+    {
+      "voltage_V": 2.382904563838,
+      "temperature_delta_C": 15.855700032431,
+      "target_kPa": 61.902178634188,
+      "prediction_kPa": 66.25679432392684
+    },
+    {
+      "voltage_V": 2.541708834164,
+      "temperature_delta_C": 14.990216627485,
+      "target_kPa": 68.890973593521,
+      "prediction_kPa": 68.84992008049826
+    },
+    {
+      "voltage_V": 2.666768930839,
+      "temperature_delta_C": 14.637807382178,
+      "target_kPa": 68.884922024545,
+      "prediction_kPa": 71.07866098146371
+    },
+    {
+      "voltage_V": 2.892915983721,
+      "temperature_delta_C": 2.456043558769,
+      "target_kPa": 72.243571713367,
+      "prediction_kPa": 68.56361302459862
+    },
+    {
+      "voltage_V": 1.64169842257,
+      "temperature_delta_C": 19.344371961312,
+      "target_kPa": 51.272015104062,
+      "prediction_kPa": 53.84124797251089
+    },
+    {
+      "voltage_V": 2.336771600877,
+      "temperature_delta_C": 12.566165100067,
+      "target_kPa": 62.600441465718,
+      "prediction_kPa": 63.495895506905676
+    }
+  ],
+  "new_input": {
+    "voltage_V": 2.0,
+    "temperature_delta_C": 10.0,
+    "prediction_kPa": 55.50120459539124
+  },
+  "selected_parameters": {
+    "training_mean": [
+      1.9409647916474377,
+      9.728617496423624
+    ],
+    "training_scale": [
+      0.5873830295411203,
+      4.780279919404366
+    ],
+    "scaled_coefficients": [
+      11.40639871089144,
+      2.710238376357668
+    ],
+    "scaled_intercept": 54.2009354729817,
+    "raw_coefficients": [
+      19.41901304128999,
+      0.5669622746057452
+    ],
+    "raw_intercept": 10.993555766753808
+  }
+}
