@@ -56,7 +56,7 @@ Veriyle sistem tanımlama; öğrenilmiş dinamikler; belirsizlik; zaman serisi t
 
 ## Başlangıç dersleri
 
-Temeller bölümünün ilk 12 dersi ve öğrenmenin matematiği bölümünün 13–19. dersleri okumaya hazır. **02 bölümü 22. dersle tamamlanacak şekilde planlandı:** 20. derste ölçekleme ve düzenlileştirme, 21. derste olasılıksal yorum, 22. derste bölüm tekrarı ve uçtan uca uygulama işlenecek. Ardından 03 — Klasik makine öğrenmesi bölümüne geçilecek. Ayrıntılı sinir ağı eğitimi daha sonra dördüncü bölümde ele alınacak.
+Temeller bölümünün ilk 12 dersi ve öğrenmenin matematiği bölümünün 13–20. dersleri okumaya hazır. **02 bölümü 22. dersle tamamlanacak şekilde planlandı:** kalan iki ders, 21 — Regresyonun olasılıksal yorumu ve belirsizlik ile 22 — Bölüm tekrarı ve uçtan uca uygulama. Ardından 03 — Klasik makine öğrenmesi bölümüne geçilecek. Ayrıntılı sinir ağı eğitimi daha sonra dördüncü bölümde ele alınacak.
 
 - [ ] [Ders 01 — Yapay zekâ nedir?](01-temeller/01-yapay-zeka-nedir.md) *(okumaya hazır)*
 - [ ] [Ders 02 — AI, ML ve DL haritası](01-temeller/02-ai-ml-dl-haritasi.md) *(okumaya hazır)*
@@ -77,7 +77,7 @@ Temeller bölümünün ilk 12 dersi ve öğrenmenin matematiği bölümünün 13
 - [ ] [Ders 17 — Genelleme ve overfitting](02-ogrenmenin-matematigi/17-genelleme-ve-overfitting.md) *(okumaya hazır)*
 - [ ] [Ders 18 — Çok girdili doğrusal regresyon ve matris gösterimi](02-ogrenmenin-matematigi/18-cok-girdili-regresyon-ve-matrisler.md) *(okumaya hazır)*
 - [ ] [Ders 19 — Matrislerle en küçük kareler ve parametrelerin belirlenebilirliği](02-ogrenmenin-matematigi/19-matrislerle-en-kucuk-kareler.md) *(okumaya hazır)*
-- [ ] Ders 20 — Özellik ölçekleme, Ridge/Lasso ve düzenlileştirme
+- [ ] [Ders 20 — Özellik ölçekleme, Ridge/Lasso ve düzenlileştirme](02-ogrenmenin-matematigi/20-olcekleme-ve-duzenlilestirme.md) *(okumaya hazır)*
 - [ ] Ders 21 — Regresyonun olasılıksal yorumu ve belirsizlik
 - [ ] Ders 22 — Bölüm tekrarı ve uçtan uca uygulama
 
