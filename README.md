@@ -11,7 +11,7 @@ Amaç; bir yöntemin neden gerektiğini anlamak, denklemlerini okuyabilmek, davr
 3. [Kaynak rehberi](KAYNAKLAR.md) ile kitap ve videoların hangi amaçla kullanılacağını gör.
 4. [Temeller](01-temeller/README.md) bölümünden sırayla ilerle.
 
-**Durum:** [Temeller bölümünün](01-temeller/README.md) 12 dersinin tamamı okumaya hazır. [Öğrenmenin matematiği](02-ogrenmenin-matematigi/README.md) bölümünde 13–20. dersler hazır. Son eklenen konu: [Ders 20 — Özellik ölçekleme, Ridge/Lasso ve düzenlileştirme](02-ogrenmenin-matematigi/20-olcekleme-ve-duzenlilestirme.md). **02 bölümü 22. dersle tamamlanacak şekilde planlandı; kalan iki ders 21 ve 22.** Ardından 03 — Klasik makine öğrenmesi bölümüne geçilecek. Yol haritasındaki kutular kişisel öğrenme ilerlemesini gösterir; dersin yayımlanması, konunun öğrenildiği anlamına gelmez.
+**Durum:** [Temeller bölümünün](01-temeller/README.md) 12 dersinin tamamı okumaya hazır. [Öğrenmenin matematiği](02-ogrenmenin-matematigi/README.md) bölümünde 13–21. dersler hazır. Son eklenen konu: [Ders 21 — Regresyonun olasılıksal yorumu ve belirsizlik](02-ogrenmenin-matematigi/21-olasiliksal-yorum-ve-belirsizlik.md). **02 bölümünde yalnızca 22 — Bölüm tekrarı ve uçtan uca uygulama kaldı.** Ardından 03 — Klasik makine öğrenmesi bölümüne geçilecek. Yol haritasındaki kutular kişisel öğrenme ilerlemesini gösterir; dersin yayımlanması, konunun öğrenildiği anlamına gelmez.
 
 ## Bölümler
 
