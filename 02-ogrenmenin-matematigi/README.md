@@ -28,10 +28,10 @@ Grafiklerde eksenleri, birimleri, ölçüm noktalarını ve model tahminlerini b
 | [18 — Çok girdili doğrusal regresyon ve matris gösterimi](18-cok-girdili-regresyon-ve-matrisler.md) | Birkaç özelliği birlikte kullanırken hesapları nasıl düzenleriz? | Okumaya hazır |
 | [19 — Matrislerle en küçük kareler ve parametrelerin belirlenebilirliği](19-matrislerle-en-kucuk-kareler.md) | Çok girdili veride parametreleri nasıl buluruz ve çözüm ne zaman tektir? | Okumaya hazır |
 | [20 — Özellik ölçekleme, Ridge/Lasso ve düzenlileştirme](20-olcekleme-ve-duzenlilestirme.md) | Özellik ölçeklerini ve katsayıları nasıl kontrol ederiz? | Okumaya hazır |
-| 21 — Regresyonun olasılıksal yorumu ve belirsizlik | Tahmin ve hata modelini nasıl yorumlarız? | Planlandı |
+| [21 — Regresyonun olasılıksal yorumu ve belirsizlik](21-olasiliksal-yorum-ve-belirsizlik.md) | Tahmin ve hata modelini nasıl yorumlarız? | Okumaya hazır |
 | 22 — Bölüm tekrarı ve uçtan uca uygulama | Öğrenme döngüsünün bütün adımlarını nasıl birleştiririz? | Planlandı |
 
-**Bölüm 22. dersle tamamlanacak şekilde planlandı.** 13–20. dersler okumaya hazır. Kalan iki ders: 21 — Regresyonun olasılıksal yorumu ve belirsizlik; 22 — Bölüm tekrarı ve uçtan uca uygulama. Ardından [03 — Klasik makine öğrenmesi](../03-klasik-makine-ogrenmesi/README.md) bölümüne geçilecek.
+**Bölüm 22. dersle tamamlanacak şekilde planlandı.** 13–21. dersler okumaya hazır. Kalan tek ders: 22 — Bölüm tekrarı ve uçtan uca uygulama. Ardından [03 — Klasik makine öğrenmesi](../03-klasik-makine-ogrenmesi/README.md) bölümüne geçilecek.
 
 Bu tablo 02 bölümünün tamamlanma planını gösterir. İleri ayrıntılar ilgili sonraki bölümlerde genişletilecek. Yol haritasındaki kutular kişisel öğrenme ilerlemesini gösterir; yayımlanan dersler otomatik olarak öğrenilmiş sayılmaz.
 
