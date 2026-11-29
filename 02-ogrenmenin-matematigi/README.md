@@ -27,11 +27,11 @@ Grafiklerde eksenleri, birimleri, ölçüm noktalarını ve model tahminlerini b
 | [17 — Genelleme ve overfitting](17-genelleme-ve-overfitting.md) | Eğitimde iyi çalışan model yeni veride neden başarısız olabilir? | Okumaya hazır |
 | [18 — Çok girdili doğrusal regresyon ve matris gösterimi](18-cok-girdili-regresyon-ve-matrisler.md) | Birkaç özelliği birlikte kullanırken hesapları nasıl düzenleriz? | Okumaya hazır |
 | [19 — Matrislerle en küçük kareler ve parametrelerin belirlenebilirliği](19-matrislerle-en-kucuk-kareler.md) | Çok girdili veride parametreleri nasıl buluruz ve çözüm ne zaman tektir? | Okumaya hazır |
-| 20 — Özellik ölçekleme, Ridge/Lasso ve düzenlileştirme | Özellik ölçeklerini ve katsayıları nasıl kontrol ederiz? | Planlandı |
+| [20 — Özellik ölçekleme, Ridge/Lasso ve düzenlileştirme](20-olcekleme-ve-duzenlilestirme.md) | Özellik ölçeklerini ve katsayıları nasıl kontrol ederiz? | Okumaya hazır |
 | 21 — Regresyonun olasılıksal yorumu ve belirsizlik | Tahmin ve hata modelini nasıl yorumlarız? | Planlandı |
 | 22 — Bölüm tekrarı ve uçtan uca uygulama | Öğrenme döngüsünün bütün adımlarını nasıl birleştiririz? | Planlandı |
 
-**Bölüm 22. dersle tamamlanacak şekilde planlandı.** 13–19. dersler okumaya hazır; 20–22. derslerle ölçekleme ve düzenlileştirme, olasılıksal yorum ve uçtan uca uygulama tamamlanacak. Ardından [03 — Klasik makine öğrenmesi](../03-klasik-makine-ogrenmesi/README.md) bölümüne geçilecek.
+**Bölüm 22. dersle tamamlanacak şekilde planlandı.** 13–20. dersler okumaya hazır. Kalan iki ders: 21 — Regresyonun olasılıksal yorumu ve belirsizlik; 22 — Bölüm tekrarı ve uçtan uca uygulama. Ardından [03 — Klasik makine öğrenmesi](../03-klasik-makine-ogrenmesi/README.md) bölümüne geçilecek.
 
 Bu tablo 02 bölümünün tamamlanma planını gösterir. İleri ayrıntılar ilgili sonraki bölümlerde genişletilecek. Yol haritasındaki kutular kişisel öğrenme ilerlemesini gösterir; yayımlanan dersler otomatik olarak öğrenilmiş sayılmaz.
 
