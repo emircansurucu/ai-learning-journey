@@ -438,7 +438,7 @@ Bu bölümün kalan planı **22. derste tamamlanacak şekilde** düzenlendi:
 - **21 — Regresyonun olasılıksal yorumu ve belirsizlik:** Tahmin ve hata modelini nasıl yorumlarız?
 - **22 — Bölüm tekrarı ve uçtan uca uygulama:** Veri ayrımından son değerlendirmeye bütün adımları nasıl birleştiririz?
 
-Ardından 03 — Klasik makine öğrenmesi bölümüne geçeceğiz. Bu üç ders henüz hazırlanmadı.
+Ardından 03 — Klasik makine öğrenmesi bölümüne geçeceğiz. [20. ders okumaya hazır](20-olcekleme-ve-duzenlilestirme.md); 21 ve 22. dersler henüz hazırlanmadı.
 
 ## Kaynak ve sonraki adım
 
@@ -448,4 +448,4 @@ Kod referansı: [NumPy — numpy.linalg.lstsq](https://numpy.org/doc/stable/refe
 
 [Önceki ders: Çok girdili regresyon ve matrisler](18-cok-girdili-regresyon-ve-matrisler.md) · [Bölüm girişine dön](README.md)
 
-**Sonraki konu:** Ders 20 — Özellik ölçekleme, Ridge/Lasso ve düzenlileştirme *(henüz hazırlanmadı)*.
+**Sonraki ders:** [Ders 20 — Özellik ölçekleme, Ridge/Lasso ve düzenlileştirme](20-olcekleme-ve-duzenlilestirme.md).
