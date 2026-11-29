@@ -56,7 +56,7 @@ Veriyle sistem tanımlama; öğrenilmiş dinamikler; belirsizlik; zaman serisi t
 
 ## Başlangıç dersleri
 
-Temeller bölümünün ilk 12 dersi ve öğrenmenin matematiği bölümünün 13–21. dersleri okumaya hazır. **02 bölümü 22. dersle tamamlanacak şekilde planlandı:** kalan tek ders, 22 — Bölüm tekrarı ve uçtan uca uygulama. Ardından 03 — Klasik makine öğrenmesi bölümüne geçilecek. Ayrıntılı sinir ağı eğitimi daha sonra dördüncü bölümde ele alınacak.
+Temeller bölümünün ilk 12 dersi ve öğrenmenin matematiği bölümünün 13–22. dersleri okumaya hazır. **02 bölümünün içerikleri 22. dersle tamamlandı.** Sırada 03 — Klasik makine öğrenmesi ve planlanan 23 — Lojistik regresyona giriş: skordan olasılığa var. Ayrıntılı sinir ağı eğitimi daha sonra dördüncü bölümde ele alınacak.
 
 - [ ] [Ders 01 — Yapay zekâ nedir?](01-temeller/01-yapay-zeka-nedir.md) *(okumaya hazır)*
 - [ ] [Ders 02 — AI, ML ve DL haritası](01-temeller/02-ai-ml-dl-haritasi.md) *(okumaya hazır)*
@@ -79,7 +79,8 @@ Temeller bölümünün ilk 12 dersi ve öğrenmenin matematiği bölümünün 13
 - [ ] [Ders 19 — Matrislerle en küçük kareler ve parametrelerin belirlenebilirliği](02-ogrenmenin-matematigi/19-matrislerle-en-kucuk-kareler.md) *(okumaya hazır)*
 - [ ] [Ders 20 — Özellik ölçekleme, Ridge/Lasso ve düzenlileştirme](02-ogrenmenin-matematigi/20-olcekleme-ve-duzenlilestirme.md) *(okumaya hazır)*
 - [ ] [Ders 21 — Regresyonun olasılıksal yorumu ve belirsizlik](02-ogrenmenin-matematigi/21-olasiliksal-yorum-ve-belirsizlik.md) *(okumaya hazır)*
-- [ ] Ders 22 — Bölüm tekrarı ve uçtan uca uygulama
+- [ ] [Ders 22 — Bölüm tekrarı ve uçtan uca uygulama](02-ogrenmenin-matematigi/22-bolum-tekrari-ve-uctan-uca-uygulama.md) *(okumaya hazır)*
+- [ ] Ders 23 — Lojistik regresyona giriş: skordan olasılığa *(planlandı; 03 bölümünün başlangıcı)*
 
 ## İlk kazanım ölçütleri
 
