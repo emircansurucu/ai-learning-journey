@@ -376,8 +376,8 @@ Ana okuma: [Dive into Deep Learning — Linear Regression](https://d2l.ai/chapte
 
 Aralıklar: NIST'in [ortalama yanıtın tahmini](https://www.itl.nist.gov/div898/handbook/pmd/section5/pmd511.htm) ve [yeni tek yanıtın öngörülmesi](https://www.itl.nist.gov/div898/handbook/pmd/section5/pmd512.htm) açıklamaları. Varyans tahmini için [Least Squares](https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd431.htm). Veriler, grafikler ve sayısal hesaplar bu ders için ayrıca hazırlanmıştır.
 
-**02 bölümünde yalnızca 22. ders kaldı:** Bölüm tekrarı ve uçtan uca uygulama. Bu son derste veri ayrımı, ölçekleme, model seçimi ve değerlendirmeyi aynı çalışma üzerinde birleştireceğiz.
+[22. ders okumaya hazır](22-bolum-tekrari-ve-uctan-uca-uygulama.md). Veri ayrımı, ölçekleme, model seçimi ve son değerlendirmeyi aynı sensör uygulamasında birleştiriyoruz. **02 bölümünün içerikleri bu son dersle tamamlandı.**
 
 [Önceki ders: Ölçekleme ve düzenlileştirme](20-olcekleme-ve-duzenlilestirme.md) · [Bölüm girişine dön](README.md)
 
-**Sonraki konu:** Ders 22 — Bölüm tekrarı ve uçtan uca uygulama *(henüz hazırlanmadı)*.
+**Sonraki ders:** [Ders 22 — Bölüm tekrarı ve uçtan uca uygulama](22-bolum-tekrari-ve-uctan-uca-uygulama.md).
