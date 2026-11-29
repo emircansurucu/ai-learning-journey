@@ -438,7 +438,7 @@ Bu bölümün kalan planı **22. derste tamamlanacak şekilde** düzenlendi:
 - **21 — Regresyonun olasılıksal yorumu ve belirsizlik:** Tahmin ve hata modelini nasıl yorumlarız?
 - **22 — Bölüm tekrarı ve uçtan uca uygulama:** Veri ayrımından son değerlendirmeye bütün adımları nasıl birleştiririz?
 
-Ardından 03 — Klasik makine öğrenmesi bölümüne geçeceğiz. [20. ders okumaya hazır](20-olcekleme-ve-duzenlilestirme.md); 21 ve 22. dersler henüz hazırlanmadı.
+Ardından 03 — Klasik makine öğrenmesi bölümüne geçeceğiz. [20. ders okumaya hazır](20-olcekleme-ve-duzenlilestirme.md); [21. ders de okumaya hazır](21-olasiliksal-yorum-ve-belirsizlik.md); 22. ders henüz hazırlanmadı.
 
 ## Kaynak ve sonraki adım
 
