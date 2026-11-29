@@ -430,15 +430,15 @@ Sistem tanımlamada da yalnızca kayıt sayısı değil, girdilerin hangi farkl�
 
 </details>
 
-## 02 bölümü ne zaman tamamlanacak?
+## 02 bölümünün kapanış dersleri
 
-Bu bölümün kalan planı **22. derste tamamlanacak şekilde** düzenlendi:
+Bu bölümün içerikleri **22. dersle tamamlandı**. Kapanış dersleri:
 
 - **20 — Özellik ölçekleme, Ridge/Lasso ve düzenlileştirme:** Katsayıları ve öğrenmeyi daha kontrollü nasıl kurarız?
 - **21 — Regresyonun olasılıksal yorumu ve belirsizlik:** Tahmin ve hata modelini nasıl yorumlarız?
 - **22 — Bölüm tekrarı ve uçtan uca uygulama:** Veri ayrımından son değerlendirmeye bütün adımları nasıl birleştiririz?
 
-Ardından 03 — Klasik makine öğrenmesi bölümüne geçeceğiz. [20. ders okumaya hazır](20-olcekleme-ve-duzenlilestirme.md); [21. ders de okumaya hazır](21-olasiliksal-yorum-ve-belirsizlik.md); 22. ders henüz hazırlanmadı.
+Sıradaki bölüm 03 — Klasik makine öğrenmesi. [20. ders okumaya hazır](20-olcekleme-ve-duzenlilestirme.md); [21. ders de okumaya hazır](21-olasiliksal-yorum-ve-belirsizlik.md); [22. ders de okumaya hazır](22-bolum-tekrari-ve-uctan-uca-uygulama.md).
 
 ## Kaynak ve sonraki adım
 
