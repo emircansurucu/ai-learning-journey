@@ -466,7 +466,7 @@ Ana okuma: [scikit-learn — Linear Models](https://scikit-learn.org/stable/modu
 
 Ölçekleme: [scikit-learn — Standardization](https://scikit-learn.org/stable/modules/preprocessing.html#standardization-or-mean-removal-and-variance-scaling). Bu dersteki veriler, çözümlü hesaplar ve grafikler ayrıca hazırlanmıştır.
 
-[21. ders okumaya hazır](21-olasiliksal-yorum-ve-belirsizlik.md). **02 bölümünde yalnızca 22 — Bölüm tekrarı ve uçtan uca uygulama kaldı.** Ardından 03 — Klasik makine öğrenmesine geçeceğiz.
+[21. ders okumaya hazır](21-olasiliksal-yorum-ve-belirsizlik.md). [22 — Bölüm tekrarı ve uçtan uca uygulama da okumaya hazır](22-bolum-tekrari-ve-uctan-uca-uygulama.md). **02 bölümünün içerikleri tamamlandı.** Sıradaki bölüm 03 — Klasik makine öğrenmesi.
 
 [Önceki ders: Matrislerle en küçük kareler](19-matrislerle-en-kucuk-kareler.md) · [Bölüm girişine dön](README.md)
 
