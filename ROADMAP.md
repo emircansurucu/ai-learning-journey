@@ -56,7 +56,7 @@ Veriyle sistem tanımlama; öğrenilmiş dinamikler; belirsizlik; zaman serisi t
 
 ## Başlangıç dersleri
 
-Temeller bölümünün ilk 12 dersi ve öğrenmenin matematiği bölümünün 13–22. dersleri okumaya hazır. **02 bölümünün içerikleri 22. dersle tamamlandı.** Sırada 03 — Klasik makine öğrenmesi ve planlanan 23 — Lojistik regresyona giriş: skordan olasılığa var. Ayrıntılı sinir ağı eğitimi daha sonra dördüncü bölümde ele alınacak.
+Temeller bölümünün 12 dersi ve öğrenmenin matematiği bölümünün 13–22. dersleri okumaya hazır. **02 bölümünün içerikleri 22. dersle tamamlandı.** [03 — Klasik makine öğrenmesi](03-klasik-makine-ogrenmesi/README.md) lojistik regresyonla başladı. Ayrıntılı sinir ağı eğitimi dördüncü bölümde ele alınacak.
 
 - [ ] [Ders 01 — Yapay zekâ nedir?](01-temeller/01-yapay-zeka-nedir.md) *(okumaya hazır)*
 - [ ] [Ders 02 — AI, ML ve DL haritası](01-temeller/02-ai-ml-dl-haritasi.md) *(okumaya hazır)*
@@ -80,7 +80,8 @@ Temeller bölümünün ilk 12 dersi ve öğrenmenin matematiği bölümünün 13
 - [ ] [Ders 20 — Özellik ölçekleme, Ridge/Lasso ve düzenlileştirme](02-ogrenmenin-matematigi/20-olcekleme-ve-duzenlilestirme.md) *(okumaya hazır)*
 - [ ] [Ders 21 — Regresyonun olasılıksal yorumu ve belirsizlik](02-ogrenmenin-matematigi/21-olasiliksal-yorum-ve-belirsizlik.md) *(okumaya hazır)*
 - [ ] [Ders 22 — Bölüm tekrarı ve uçtan uca uygulama](02-ogrenmenin-matematigi/22-bolum-tekrari-ve-uctan-uca-uygulama.md) *(okumaya hazır)*
-- [ ] Ders 23 — Lojistik regresyona giriş: skordan olasılığa *(planlandı; 03 bölümünün başlangıcı)*
+- [ ] [Ders 23 — Lojistik regresyona giriş: skordan olasılığa](03-klasik-makine-ogrenmesi/23-lojistik-regresyona-giris.md) *(okumaya hazır; 03 bölümünün başlangıcı)*
+- [ ] Ders 24 — Bernoulli olabilirliği ve ikili çapraz entropi *(planlandı)*
 
 ## İlk kazanım ölçütleri
 

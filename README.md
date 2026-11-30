@@ -11,7 +11,7 @@ Amaç; bir yöntemin neden gerektiğini anlamak, denklemlerini okuyabilmek, davr
 3. [Kaynak rehberi](KAYNAKLAR.md) ile kitap ve videoların hangi amaçla kullanılacağını gör.
 4. [Temeller](01-temeller/README.md) bölümünden sırayla ilerle.
 
-**Durum:** [Temeller bölümünün](01-temeller/README.md) 12 dersi ve [Öğrenmenin matematiği](02-ogrenmenin-matematigi/README.md) bölümünün 13–22 arasındaki 10 dersi okumaya hazır. **02 bölümünün içerikleri tamamlandı.** Son eklenen konu: [Ders 22 — Bölüm tekrarı ve uçtan uca uygulama](02-ogrenmenin-matematigi/22-bolum-tekrari-ve-uctan-uca-uygulama.md); sabit sensör verisi, çalıştırılabilir Python uygulaması ve iki sonuç grafiğiyle öğrenme döngüsünü birleştiriyor. Sırada [03 — Klasik makine öğrenmesi](03-klasik-makine-ogrenmesi/README.md) ve planlanan 23 — Lojistik regresyona giriş: skordan olasılığa var. Yol haritasındaki kutular kişisel öğrenme ilerlemesini gösterir; dersin yayımlanması, konunun öğrenildiği anlamına gelmez.
+**Durum:** [Temeller bölümünün](01-temeller/README.md) 12 dersi ve [Öğrenmenin matematiği](02-ogrenmenin-matematigi/README.md) bölümünün 13–22 arasındaki 10 dersi okumaya hazır. [03 — Klasik makine öğrenmesi](03-klasik-makine-ogrenmesi/README.md) başladı. Son eklenen konu: [Ders 23 — Lojistik regresyona giriş: skordan olasılığa](03-klasik-makine-ogrenmesi/23-lojistik-regresyona-giris.md); doğrusal skor, sigmoid ve karar eşiğini bir LiDAR örneğinde ayırıyor. Yol haritasındaki kutular kişisel öğrenme ilerlemesini gösterir; dersin yayımlanması, konunun öğrenildiği anlamına gelmez.
 
 ## Bölümler
 

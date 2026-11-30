@@ -292,7 +292,7 @@ Sorulardan birinde takılırsan [Denklemleri hatırlama rehberinde](DENKLEMLERI-
 
 Bu bölümün sonunda bir regresyon problemini girdisi ve hedefiyle tanımlayabilir, kaybını yazabilir, parametrelerin nasıl bulunduğunu açıklayabilir ve eğitim başarısını bağımsız değerlendirmeden ayırabilmelisin. Bu uygulamayı kendi cümlelerinle anlatabiliyorsan sonraki bölüm için iyi bir temel kurmuşsun demektir.
 
-Sıradaki bölüm **03 — Klasik makine öğrenmesi**. İlk planlanan ders **23 — Lojistik regresyona giriş: skordan olasılığa**. Basınç gibi sürekli bir sayı yerine iki sınıftan birine ait olma olasılığını öğrenmeye geçeceğiz; 23. ders henüz hazırlanmadı.
+[03 — Klasik makine öğrenmesi](../03-klasik-makine-ogrenmesi/README.md) başladı. [Ders 23 — Lojistik regresyona giriş: skordan olasılığa](../03-klasik-makine-ogrenmesi/23-lojistik-regresyona-giris.md), tanıdık $wx+b$ hesabını basınç tahmini yerine sınıf olasılığı üreten bir modelin ara skoru olarak kullanıyor.
 
 ## Kaynaklar
 
@@ -300,4 +300,4 @@ Sıradaki bölüm **03 — Klasik makine öğrenmesi**. İlk planlanan ders **23
 - [scikit-learn — Pipeline](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html): dönüşüm ile tahmin ediciyi aynı nesnede birleştirmek.
 - [scikit-learn — Linear models](https://scikit-learn.org/stable/modules/linear_model.html): Ridge ve Lasso amaç fonksiyonları. Veri, hesaplar ve grafikler bu ders için hazırlanmıştır.
 
-[Önceki ders: Olasılıksal yorum ve belirsizlik](21-olasiliksal-yorum-ve-belirsizlik.md) · [Bölüm girişine dön](README.md) · [Sonraki bölüm: Klasik makine öğrenmesi](../03-klasik-makine-ogrenmesi/README.md)
+[Önceki ders: Olasılıksal yorum ve belirsizlik](21-olasiliksal-yorum-ve-belirsizlik.md) · [Bölüm girişine dön](README.md) · [Sonraki ders: Skordan olasılığa](../03-klasik-makine-ogrenmesi/23-lojistik-regresyona-giris.md)

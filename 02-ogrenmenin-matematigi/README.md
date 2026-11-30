@@ -31,7 +31,7 @@ Grafiklerde eksenleri, birimleri, ölçüm noktalarını ve model tahminlerini b
 | [21 — Regresyonun olasılıksal yorumu ve belirsizlik](21-olasiliksal-yorum-ve-belirsizlik.md) | Tahmin ve hata modelini nasıl yorumlarız? | Okumaya hazır |
 | [22 — Bölüm tekrarı ve uçtan uca uygulama](22-bolum-tekrari-ve-uctan-uca-uygulama.md) | Öğrenme döngüsünün bütün adımlarını nasıl birleştiririz? | Okumaya hazır |
 
-**Bölümün içerikleri 22. dersle tamamlandı.** 13–22 arasındaki 10 ders okumaya hazır. [Son uygulama](22-bolum-tekrari-ve-uctan-uca-uygulama.md); sabit sensör verisi, çalıştırılabilir Python kodu, model karşılaştırması ve test grafikleri içerir. Sırada [03 — Klasik makine öğrenmesi](../03-klasik-makine-ogrenmesi/README.md) ve planlanan 23 — Lojistik regresyona giriş: skordan olasılığa var.
+**Bölümün içerikleri 22. dersle tamamlandı.** 13–22 arasındaki 10 ders okumaya hazır. [Son uygulama](22-bolum-tekrari-ve-uctan-uca-uygulama.md); sabit sensör verisi, çalıştırılabilir Python kodu, model karşılaştırması ve test grafikleri içerir. [03 — Klasik makine öğrenmesi](../03-klasik-makine-ogrenmesi/README.md) başladı. [Ders 23 — Lojistik regresyona giriş: skordan olasılığa](../03-klasik-makine-ogrenmesi/23-lojistik-regresyona-giris.md) okumaya hazır.
 
 Bu tablo 02 bölümünün yayımlanmış derslerini gösterir. İleri ayrıntılar ilgili sonraki bölümlerde genişletilecek. Yol haritasındaki kutular kişisel öğrenme ilerlemesini gösterir; yayımlanan dersler otomatik olarak öğrenilmiş sayılmaz.
 

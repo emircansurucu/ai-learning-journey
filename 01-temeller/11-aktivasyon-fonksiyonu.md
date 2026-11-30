@@ -227,7 +227,7 @@ Aktivasyonlar negatif toplamda farklı çıktı verdi. Sıfır ve pozitif toplam
 <details>
 <summary>Gerekçeyi aç</summary>
 
-Skor $z=2(-1)+1=-1$. Özdeşlik bu sayıyı aynen verir; ReLU sıfıra çevirir; sigmoid yaklaşık $0{,}269$ verir. Üçünde de önce aynı ara hesap yapılır. Görev sürekli bir niceliği tahmin etmekse [Ders 14](../02-ogrenmenin-matematigi/14-dogrusal-regresyon.md)'te bu doğrusal hesabı doğrudan kullanacağız. İkili sınıflandırmada ise bir skorun sigmoid ile olasılık tahminine çevrilmesi ve tahmine karar eşiği uygulanması iki ayrı adımdır.
+Skor $z=2(-1)+1=-1$. Özdeşlik bu sayıyı aynen verir; ReLU sıfıra çevirir; sigmoid yaklaşık $0{,}269$ verir. Üçünde de önce aynı ara hesap yapılır. Görev sürekli bir niceliği tahmin etmekse [Ders 14](../02-ogrenmenin-matematigi/14-dogrusal-regresyon.md)'te bu doğrusal hesabı doğrudan kullanacağız. [Ders 23'teki](../03-klasik-makine-ogrenmesi/23-lojistik-regresyona-giris.md) ikili sınıflandırmada ise bir skorun sigmoid ile olasılık tahminine çevrilmesi ve tahmine karar eşiği uygulanması iki ayrı adımdır.
 
 </details>
 

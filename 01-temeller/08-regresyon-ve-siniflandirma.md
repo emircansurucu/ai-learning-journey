@@ -222,7 +222,7 @@ Her sınıflandırıcının skoru olasılık değildir. Olasılık olarak sunula
 
 Örneğin gecikmeyi kaçırmak ile gereksiz alarm vermenin sonuçları farklıysa eşik seçimi bunu dikkate alabilir. Bu seçimi test sonucunu güzelleştirmek için sonradan ayarlamayız; görev ve doğrulama verisi üzerinden belirleriz.
 
-Formüle geçmeden bu ayrımı hatırla: **süre tahmini → saniye; sınıf olasılığı → 0 ile 1 arası sayı; sınıf kararı → kategori.** Modelin olasılığı sabitken yalnızca karar eşiğini değiştirirsen, yalnızca karar değişebilir. [Ders 11](11-aktivasyon-fonksiyonu.md), bir ara skoru 0 ile 1 arasına taşıyan sigmoid'i tanıtıyor. [Klasik makine öğrenmesi](../03-klasik-makine-ogrenmesi/README.md) bölümünde bu skoru ikili sınıflandırma için kullanacağız.
+Formüle geçmeden bu ayrımı hatırla: **süre tahmini → saniye; sınıf olasılığı → 0 ile 1 arası sayı; sınıf kararı → kategori.** Modelin olasılığı sabitken yalnızca karar eşiğini değiştirirsen, yalnızca karar değişebilir. [Ders 11](11-aktivasyon-fonksiyonu.md), bir ara skoru 0 ile 1 arasına taşıyan sigmoid'i tanıtıyor. [Ders 23](../03-klasik-makine-ogrenmesi/23-lojistik-regresyona-giris.md) bu skoru ikili sınıflandırma için nasıl kullanacağımızı gösteriyor.
 
 ## 8. Kaç sınıf olabilir?
 
