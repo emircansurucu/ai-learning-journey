@@ -35,6 +35,8 @@ Grafiklerde eksenleri, birimleri, ölçüm noktalarını ve model tahminlerini b
 
 Bu tablo 02 bölümünün yayımlanmış derslerini gösterir. İleri ayrıntılar ilgili sonraki bölümlerde genişletilecek. Yol haritasındaki kutular kişisel öğrenme ilerlemesini gösterir; yayımlanan dersler otomatik olarak öğrenilmiş sayılmaz.
 
+**Tekrar için:** [Denklemleri hatırlama rehberi](DENKLEMLERI-HATIRLA.md), bir denklemin neyi hesapladığını ve hangi terim değişince ne olacağını dersler üzerinden karşılaştırır. [Ders 22'nin karışık sorularıyla](22-bolum-tekrari-ve-uctan-uca-uygulama.md#karışık-tekrar-hangi-hesap-hangi-karar) formüle bakmadan kendini kontrol edebilirsin.
+
 ## Ön koşullar
 
 [Temeller bölümünün](../01-temeller/README.md) model, parametre, eğitim–tahmin ve regresyon kavramları. İlk ders için temel cebir yeterlidir; türev ve matris gösterimleri kullanılacakları yerde açıklanacaktır.

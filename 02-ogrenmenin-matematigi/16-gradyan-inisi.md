@@ -209,6 +209,8 @@ $$
 
 Yani her adımda mevcut sapmayı $1-2\eta$ ile çarpıyoruz.
 
+**Grafiğe bakmadan önce düşün:** Başlangıç bias'ı ve başlangıçtaki türev aynı olsun. Öğrenme hızı büyürse ilk adım uzar. Peki minimumun öbür tarafına geçmek her seferinde kötü mü? İpucu: Negatif çarpan **tarafın değiştiğini**, çarpanın mutlak değeri **minimuma uzaklığın nasıl değiştiğini** söyler.
+
 ![Farklı öğrenme hızlarında bias ve kaybın değişimi](assets/16-ogrenme-hizi.svg)
 
 Solda parametre, sağda kayıp gösterilir. Bütün deneyler $b_0=8$'den başlar ve **$w=20$ sabit** tutulur.
@@ -223,6 +225,23 @@ Solda parametre, sağda kayıp gösterilir. Bütün deneyler $b_0=8$'den başlar
 Minimumun öbür tarafına geçmek tek başına başarısızlık değildir. Yeşil deneyde mesafe küçülür ve kayıp düşer. Turuncu deneyde mesafe büyür; buna **ıraksama (divergence)** denir. Minimuma yaklaşmaya ise **yakınsama (convergence)** diyoruz.
 
 Bu özel tek parametreli karesel kayıpta, başlangıç optimumda değilse sabit eta ile yakınsama için $0<\eta<1$ gerekir. Bu aralık **başka kayıplar veya iki parametreli model için genel bir reçete değildir**. Kaybın eğriliği ve değişkenlerin ölçeği uygun adımı etkiler.
+
+### Aynı sensör örneğinde bir adımı formüle bakmadan kur
+
+[Ders 15](15-kayip-fonksiyonu.md)'deki A modeline dön: eğim $20$, bias $10$. Eğim sabit. MSE'yi azaltmak için bias ilk adımda artmalı mı, azalmalı mı? Öğrenme hızı $1/4$ ise yeni bias'ı ve yeni MSE'yi bul. Sonra şu ayrımı kendi cümlenle söyle: **Bias'ı değiştirmekle öğrenme hızını değiştirmek arasındaki fark ne?**
+
+<details>
+<summary>Adımı kontrol et</summary>
+
+Artıklar $0,-4,0$; bias türevi $2(0-4+0)/3=-8/3$. Negatif türevi çıkardığımız için bias artar:
+
+$$
+b_{\text{yeni}}=10-\frac14\left(-\frac83\right)=\frac{32}{3}.
+$$
+
+Yeni artıklar $2/3,-10/3,2/3$. Yeni MSE $(4+100+4)/27=4$ kPa²; önceki $16/3$ kPa²'den küçük. Bias değişirse o anda tahminler değişir. Öğrenme hızı değişirse mevcut tahmin ve kayıp aynı kalır; **bir sonraki parametre adımının** boyu değişir.
+
+</details>
 
 ## 6. İki parametre: kısmi türev ve gradyan
 

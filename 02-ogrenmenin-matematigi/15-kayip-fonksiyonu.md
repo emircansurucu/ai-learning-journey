@@ -161,6 +161,19 @@ $$
 
 B modelinin işaretli artıklarının ortalaması sıfırdır. Buna rağmen MAE ve MSE sıfır değildir. Bu, neden önce artıkları dönüştürdüğümüzü gösterir.
 
+### Üç farklı soru, üç farklı hesap
+
+Buradaki $20x+10$ **tahmin üretir**. Örneğin $x=2$ V için $50$ kPa verir. $50-54=-4$ kPa, o tahminin **işaretli artığıdır**. $(-4)^2=16$ kPa² ise örneğin **kare kaybıdır**. Henüz bir parametrenin kaç birim değişeceğini söylemedik; [Ders 16](16-gradyan-inisi.md) bu işi yapan güncelleme kuralını kuracak.
+
+**Yukarıdaki hesaba bakmadan hatırla:** Tek bir artığın büyüklüğü $2$'den $4$ kPa'ya çıkarsa mutlak ve kare kayıp kaça katlanır? A ile B'nin sıralaması neden ölçüte göre değişti?
+
+<details>
+<summary>Kısa cevap</summary>
+
+Mutlak kayıp $2$'den $4$'e çıkar: iki kat. Kare kayıp $4$'ten $16$'ya çıkar: dört kat. B, A'nın büyük hatasını küçültürken uçlarda iki küçük hata ekledi. Bu değişiklik kare kayıpların toplamını azalttı, mutlak kayıpların toplamını ise artırdı.
+
+</details>
+
 ## 5. Kayıp gerçekten farklı parametreler seçtiriyor mu?
 
 Yalnızca iki adayı karşılaştırmak yerine eğimi $w=20$'de sabit tutup bütün bias değerlerini düşünelim:

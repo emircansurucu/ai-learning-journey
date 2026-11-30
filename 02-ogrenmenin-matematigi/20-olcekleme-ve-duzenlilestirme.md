@@ -363,6 +363,17 @@ Ridge çözümü **toplam amacı azalttı**, fakat MSE arttı. Bir hata yok; aza
 
 Farklı lambda değerlerinin toplam amaçlarını en küçüğünü seçmek için doğrudan karşılaştırmayız: her lambda başka bir amaç tanımlar. Lambda'yı doğrulama verisindeki, uygulamayla uyumlu tahmin ölçütüyle seçeriz.
 
+### Ceza mı, adım mı?
+
+Formüllere bakmadan ayır: Eğitim verisi ve mevcut katsayılar aynı. Önce yalnızca Ridge cezasının gücünü iki katına çıkarıyorsun. Sonra başlangıca dönüp yalnızca gradyan inişinin öğrenme hızını iki katına çıkarıyorsun. Hangi durumda **azaltmak istediğin sayı**, hangi durumda **bir sonraki adım** değişir?
+
+<details>
+<summary>Görevleri aç</summary>
+
+$\lambda$ artarsa ceza teriminin ağırlığı büyür; aynı katsayılarda tahminler ve MSE değişmese de, katsayıların normu sıfır değilse toplam amaç büyür. Yeniden eğitirsek seçilen katsayılar değişebilir. $\eta$ ise [Ders 16'daki](16-gradyan-inisi.md) öğrenme hızıdır: aynı amaç ve aynı noktada bir sonraki adımı ayarlar. [Ders 22'de](22-bolum-tekrari-ve-uctan-uca-uygulama.md) Ridge için $\lambda=0{,}01$, $0{,}1$ ve $1$ adaylarının doğrulama MSE'lerini bul; en büyük cezanın en iyi doğrulama sonucu olup olmadığını kontrol et.
+
+</details>
+
 ## 11. Genel matris biçimi ve ölçeğin önemi
 
 Bias dahil standartlaştırılmış matris $\tilde{\mathbf Z}$, parametre vektörü $\boldsymbol\beta=(v_1,v_2,c)^\top$ olsun. Ridge için:

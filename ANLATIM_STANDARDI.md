@@ -32,6 +32,17 @@ Bu akış konuya göre uygulanır. Kavramsal bir derse gereksiz denklem veya kod
 - Ön koşulları belirt; ilgili önceki derslere bağlantı ver.
 - Dersin başında veya sonunda önceki/sonraki ders bağlantıları kullan; yalnızca mevcut dosyalara bağlan.
 
+## Denklemi tanı, hatırla ve kullan
+
+Dersin bir veya iki ana denklemini seç. Önce küçük bir problemde neyi hesaplamak istediğimizi göster. Ardından denklemi türet; sonucu hangi varsayımın taşıdığını ve o varsayım kalkınca neyin değiştiğini açıkla.
+
+1. **Tanı:** Denklemi tek başına göster. Okuyucu hangi işi yaptığını, girdisini ve çıktısını söylesin. Aynı hesap başka bir modelde geçiyorsa görev farkını belirt.
+2. **Hatırla:** Problemi denklem görünmeden sor. Okuyucu denklemi yazsın veya küçük örnekten yeniden kursun. Çözümü açılabilir bir bölümde ver.
+3. **Önce tahmin et, sonra doğrula:** Bir terimi değiştir; sabit kalanları belirt. Okuyucu yönü, büyüklüğü veya neyin sabit kalacağını önce söylesin, sonra grafiğe veya hesaba baksın.
+4. **Başka yerde kullan:** Aynı hesabı ileride yeni bir problemde yeniden sor. Örneğin ağırlıklı toplamı nöronda ara skor, doğrusal regresyonda doğrudan tahmin olarak karşılaştır. Bölüm sonunda model, kayıp ve güncelleme kurallarını aynı soruda ayırt ettir.
+
+Kavramsal derslerde aynı yöntemi bir karara uygula: Örneğin okuyucudan veriyi belirli bir amaca göre bölmesini ve seçimini gerekçelendirmesini iste.
+
 ## Görsel ve uygulama kuralları
 
 - Her görsel belirli bir soruyu cevaplasın.

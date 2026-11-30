@@ -98,6 +98,8 @@ Buradaki “bias” kelimesi modeldeki sabit terimdir; bir hata istatistiği ola
 
 ## 4. Grafik: Eğimi değiştirmek ve doğruyu kaydırmak
 
+**Grafiğe bakmadan önce:** Başlangıçta ağırlık $2$, bias $1$. $x=-1,0,1$ noktalarını düşün. Önce ağırlığı $2$'den $1$'e indirip bias'ı tut. Hangi sonuç yukarı gider, hangisi aşağı gider, hangisi aynı kalır? Şimdi başlangıca dön ve yalnızca bias'ı $1$'den $2$'ye çıkar. Üç nokta aynı miktarda mı hareket eder?
+
 ![Solda bias 1 sabitken dört ağırlığın farklı eğimleri; sağda ağırlık 2 sabitken üç bias'ın paralel doğruları](assets/10-agirlik-bias.svg)
 
 İki panelin de yatay ekseni $x$, dikey ekseni $z$.
@@ -116,6 +118,22 @@ Buradaki “bias” kelimesi modeldeki sabit terimdir; bir hata istatistiği ola
 - $x=0$'daki değer doğrudan $b$.
 
 **Tek girdili ara toplam grafiğinde ağırlık eğim, bias dikey eksen kesişimidir.** Çok girdili nöronda her ağırlık kendi girişinin katkısını ayarlar; tek bir eğimle bütün davranışı anlatamayız.
+
+<details>
+<summary>Tahmini kontrol et</summary>
+
+Başlangıç $z=2x+1$. Yeni değerden eskisini çıkarınca:
+
+| Tek değişiklik | $x=-1$ | $x=0$ | $x=1$ | Kısa gerekçe |
+|---|---:|---:|---:|---|
+| Ağırlık $2\to1$, bias sabit | $+1$ | $0$ | $-1$ | Ağırlık değişimi $x$ ile çarpılır. |
+| Bias $1\to2$, ağırlık sabit | $+1$ | $+1$ | $+1$ | Sabit terim her girişe aynı miktarı ekler. |
+
+Genel kontrol: Yalnızca ağırlığı $\Delta w$ değiştirirsek skor değişimi $\Delta z=x\,\Delta w$ olur; yalnızca bias'ı $\Delta b$ değiştirirsek $\Delta z=\Delta b$. Burada $\Delta$, yeni değer eksi eski değer demektir.
+
+</details>
+
+**Bu hesabı nerede tekrar göreceğiz?** Nöronda $wx+b$ bir **ara toplam**; ardından aktivasyon gelir. [Ders 14'teki doğrusal regresyonda](../02-ogrenmenin-matematigi/14-dogrusal-regresyon.md) aynı işlem **doğrudan tahmin** üretir. Oradaki başlangıç adayı $20x+10$; buradaki $2x+1$ hesabının sayısal olarak on katı. Katsayıların birimleri farklı olsa da eğim ve kaydırma mantığı aynıdır.
 
 ## 5. Neden yalnızca ağırlık yeterli değil?
 

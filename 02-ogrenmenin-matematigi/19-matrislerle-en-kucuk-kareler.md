@@ -339,6 +339,17 @@ Paneller farklı veri örneklerine aittir. Gri eğrilerin üzerindeki sayılar i
 
 Eğitimde eşit tahmin yapan çözümler her yeni girdide eşit davranmak zorunda değildir. Örneğin $(x_1,x_2)=(1,0)$ gibi eğitim bağımlılığının dışındaki bir girdide ilk iki model sırasıyla $31$ ve $29$ tahmin eder. Hangisinin doğru olduğunu eski veri tek başına söylemez.
 
+**Önce sözel tahmin:** Ölçüm sayısını bin artırıyoruz. Yeni satırların tamamı yine $x_2=2x_1$ koşulunu sağlıyor. İki ağırlığı artık ayrı ayrı bulabilir miyiz? Elinde yalnızca bir ek ölçüm hakkı varsa $(x_1,x_2)=(3,6)$ ile $(1,0)$ arasında hangisini seçersin?
+
+<details>
+<summary>Deney tasarımı cevabını aç</summary>
+
+$(3,6)$ eski bağımlılığı korur. Bin satır daha eklesek de ikinci sütun birincinin iki katı olarak kalır. $(1,0)$ bağımlılığı bozar; örneğin yukarıdaki iki aday bu girişte $31$ ve $29$ tahmin eder. Eski veride $x_1$ en az iki farklı değer alıyorsa, bu ek satır üç sütunu bağımsız kılar. Bu durumda en küçük kareler çözümü tek olur. Gürültülü gerçek bir deneyde ise tek ölçümle yetinmek yerine özellikleri yeterli aralıklarda ayrı ayrı değiştirmek kestirimi daha sağlam hâle getirir.
+
+</details>
+
+[Ders 18'de](18-cok-girdili-regresyon-ve-matrisler.md) bir sütun bir katsayının bütün tahminlere katkısıydı. Buradaki kilit fikir: İki sütun orantılıysa katkılardan birini öbürüne aktarabiliriz ve **tahmin vektörü değişmez**.
+
 ## 9. Ters matris formülünün koşulu
 
 Normal denklemleri:

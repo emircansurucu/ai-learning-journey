@@ -220,6 +220,17 @@ Aktivasyonlar negatif toplamda farklı çıktı verdi. Sıfır ve pozitif toplam
 
 </details>
 
+### Önceki dersin hesabını başka yerde tanı
+
+[Ders 10](10-agirlik-ve-bias.md)'daki $w=2$, $b=1$ örneğine dön. Bir girişin değeri $-1$ olsun. **Ara skoru yaz ve hangi fonksiyonun çıktıyı negatif bırakacağını, sıfırlayacağını veya 0 ile 1 arasına taşıyacağını formüle bakmadan söyle.**
+
+<details>
+<summary>Gerekçeyi aç</summary>
+
+Skor $z=2(-1)+1=-1$. Özdeşlik bu sayıyı aynen verir; ReLU sıfıra çevirir; sigmoid yaklaşık $0{,}269$ verir. Üçünde de önce aynı ara hesap yapılır. Görev sürekli bir niceliği tahmin etmekse [Ders 14](../02-ogrenmenin-matematigi/14-dogrusal-regresyon.md)'te bu doğrusal hesabı doğrudan kullanacağız. İkili sınıflandırmada ise bir skorun sigmoid ile olasılık tahminine çevrilmesi ve tahmine karar eşiği uygulanması iki ayrı adımdır.
+
+</details>
+
 ## 7. Anlama kontrolü
 
 1. ReLU'ya $z=4$ gelirse çıktı kaçtır? Bu çıktı neden bir olasılık sayılamaz?

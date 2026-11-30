@@ -139,6 +139,32 @@ ifadesini en küçük yapmaya indirgenir. **Bağımsız, sıfır ortalamalı, sa
 
 Önemli sınır: En küçük kareleri uygulamak için normal dağılım varsaymak zorunda değildik. Bu varsayım, yaptığımız işlemi olasılıksal olarak yorumlamanın belirli bir yoludur.
 
+### Varsayım değişince ne değişir?
+
+**Hesaplamadan önce:** Gürültünün standart sapması $\sigma$, bütün ölçümler için ortak ve sabit. Bu değeri $\sigma$'dan $2\sigma$'ya çıkarırsak aynı veride hangi doğru kareler toplamını en küçük yapar? Peki gürültü artık her girdide farklıysa aynı sonuca güvenebilir miyiz?
+
+<details>
+<summary>Olabilirlik denkleminden kontrol et</summary>
+
+Ortak $\sigma$ ikiye katlanınca kareler toplamının önündeki $1/(2\sigma^2)$ çarpanı dörtte bire iner. Logaritmalı ilk terim değişir fakat doğruya bağlı değildir. Dolayısıyla aday doğruların sıralaması değişmez; aynı doğru seçilir. Buna karşılık gürültü modeli ölçümlerin daha geniş saçılmasını bekler.
+
+Bağımsız normal ölçümler için standart sapmalar farklı ve önceden biliniyorsa, artık her karenin önünde farklı bir $1/(2\sigma_i^2)$ bulunur. Burada $\sigma_i$ ilgili ölçümün standart sapmasıdır. Daha çok saçılan ölçümün karesi daha az ağırlık alır; en iyi doğru değişebilir. Bu örnekte $\sigma$ gürültüyü, [Ders 20'deki](20-olcekleme-ve-duzenlilestirme.md) $\lambda$ katsayı cezasını, [Ders 16'daki](16-gradyan-inisi.md) $\eta$ ise güncelleme adımını anlatır.
+
+</details>
+
+### MSE bir noktada neden ortalamayı seçer?
+
+Aynı $x$ girdisinde olası hedefleri düşün. Yeterli ikinci moment varsa, bu hedeflerin koşullu ortalamasını $m=E[Y\mid X=x]$ diye yazalım. Bir tek sayı $a$ tahmin edeceğiz. $Y-a=(Y-m)+(m-a)$ yazıp kareyi açınca:
+
+$$
+E[(Y-a)^2\mid X=x]
+=E[(Y-m)^2\mid X=x]+(m-a)^2.
+$$
+
+Çapraz terim sıfırdır, çünkü $E[Y-m\mid X=x]=0$. Birinci terim tahminimiz $a$'ya bağlı değildir; ikinci terim $a=m$ olunca sıfır olur. Bu yüzden **karesel hata altında ideal nokta tahmini koşullu ortalamadır**. Bu sonuç normal dağılım gerektirmez; ayrıca sonlu veriden eğittiğimiz doğrusal modelin bu ortalamayı kusursuz öğreneceğini söylemez.
+
+Hedef sadece $0$ ya da $1$ olursa aynı ortalama, $0\cdot P(Y=0\mid X=x)+1\cdot P(Y=1\mid X=x)$ demektir: yani **sınıf 1'in koşullu olasılığı**. Bu fikir [ikili sınıflandırmaya](../01-temeller/08-regresyon-ve-siniflandirma.md) köprü kurar.
+
 ## 5. Ortalama tahmini ile yeni ölçüm belirsizliği
 
 İki ayrı soru var:

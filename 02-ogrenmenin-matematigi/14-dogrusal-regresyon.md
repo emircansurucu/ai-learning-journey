@@ -122,6 +122,19 @@ Neden kare? Negatif ve pozitif farkların birbirini götürmesini önler. Ayrıc
 
 Artık kPa biriminde olduğundan $S$'nin birimi kPa²'dir. Kareler toplamını basınç değerinin kendisiyle karıştırmamalıyız.
 
+### Aynı doğrusal hesap, farklı görev
+
+[Ders 10](../01-temeller/10-agirlik-ve-bias.md)'da $2x+1$ nöronun **ara toplamıydı**. Şimdi $20x+10$ kullanacağız: sayısal biçimi onun on katı, fakat burada sonuç kPa cinsinden **basınç tahmini**. Her iki durumda da yalnızca eğimi değiştirmek $x$ ile orantılı bir etki yapar; yalnızca sabit terimi değiştirmek bütün tahminleri aynı miktarda kaydırır.
+
+**Devam etmeden önce:** $20x+10$ başlangıç doğrusunun bias'ını $1$ kPa artır, eğimi sabit tut. $x=1,2,3$ V için hangi tahmin artar? Hangi noktada hata küçülür? Üç hatanın kareleri toplamı azalır mı?
+
+<details>
+<summary>Önce yönü, sonra hesabı kontrol et</summary>
+
+Üç tahmin de $1$ kPa artıp $31,51,71$ olur. Referans hedefler $30,54,70$ olduğu için artıklar $1,-3,1$'dir. Ortadaki hatanın büyüklüğü $4$'ten $3$'e iner; uçlardaki iki hata $0$'dan $1$'e çıkar. Kareler toplamı $16$'dan $1+9+1=11$'e düşer. Bazı örnekleri kötüleştiren değişiklik, bütün örnekler üzerinden hesaplanan kaybı azaltabilir.
+
+</details>
+
 ## 5. Adayları bu ölçütle karşılaştıralım
 
 | Model | Tahminler (kPa) | Artıklar (kPa) | $S$ (kPa²) |

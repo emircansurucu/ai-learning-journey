@@ -271,6 +271,22 @@ Rastgele bölme, örneklerin uygun biçimde bağımsız olduğu ve benzer çalı
 
 Tek doğru bölme biçimi yoktur. Soru şudur: **Modeli hangi yeni durumda kullanacağız?** Aynı cihazın yarınki ölçümü ile hiç görmediğimiz cihazın ölçümü farklı değerlendirme hedefleridir.
 
+### Aynı kareler, iki farklı sınav
+
+A, B, C ve D adlı dört ayrı sürüş kaydımız olsun. Her kayıtta kareler sırayla $1,2,3,\ldots$ diye numaralanmış. Asıl hedefimiz **daha önce görmediğimiz bir sürüşte** çalışmak. Aşağıdaki iki ayrımdan hangisi bu hedefe daha yakın? Neden?
+
+| Ayrım | Eğitim | Doğrulama | Test |
+|---|---|---|---|
+| Kareye göre | Her sürüşte karelerin çoğu | Her sürüşten bazı kareler | A, B, C, D'nin her birinden başka kareler |
+| Sürüşe göre | A ve B'nin bütün kareleri | C'nin bütün kareleri | D'nin bütün kareleri |
+
+<details>
+<summary>Kararı ve gerekçeyi aç</summary>
+
+Sürüşe göre ayırırız. İlk durumda A sürüşünün örneğin 100. karesi eğitimde, 101. karesi testte olabilir. Sahne ve nesneler neredeyse aynı kalmışsa model, yepyeni bir sürüşe göre daha tanıdık bir örnekle karşılaşır. İkinci ayrımda model seçildikten sonra D'ye dokunuruz. D tek başına her yol ve hava koşulunun temsilcisi olmayabilir; test edilen koşulu raporda açıkça söyleriz.
+
+</details>
+
 ### Dağılım değişimi ayrı bir sorun olabilir
 
 **Dağılım değişimi (distribution shift)**, uygulamadaki verilerin eğitimdeki koşullardan farklı davranmasıdır. Örneğin yalnızca bir sıcaklık aralığında eğitilen sensör dönüşümü, başka sıcaklıklarda sistematik hata yapabilir.

@@ -312,6 +312,17 @@ $$
 
 Bizim örneğimizde $(4\times3)(3\times1)\to(4\times1)$.
 
+### Bir katsayı değişince matrisin neresine bakarsın?
+
+Bütün çarpımı yeniden yapmadan düşün: Yalnızca sıcaklık ağırlığı $0{,}5$'ten $1$'e çıkarsa hangi satırların tahmini değişir? Başlangıca dönüp bu kez yalnızca bias'ı $2$ kPa artırsan hangi sütuna bakarsın?
+
+<details>
+<summary>Sütunla kontrol et</summary>
+
+Sıcaklık ağırlığındaki $0{,}5$ kPa/°C artışı, ikinci sütundaki sıcaklık farklarıyla çarparız. İlk iki satırda fark $0$ olduğu için tahmin aynı; son ikisinde fark $10$ °C olduğu için tahmin $5$ kPa artar. Bias değişince son sütundaki $1$'ler devreye girer: dört tahmin de $2$ kPa artar. **Satır tek bir ölçümün tahminini; sütun tek bir katsayının bütün tahminler üzerindeki etkisini** okumamızı sağlar.
+
+</details>
+
 ## 9. Yeni bir girişte tahmin
 
 Gerilim $1{,}5$ V ve gerçek sıcaklık $26$ °C olsun. Sıcaklık farkı $x_2=26-20=6$ olur.

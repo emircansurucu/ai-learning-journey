@@ -205,6 +205,19 @@ Sağda yatay eksen tahmin, düşey eksen artık değeridir. Sıfır çizgisine y
 
 Bu sekiz noktadan gürültünün normal dağıldığını, varyansın her yerde sabit olduğunu veya modelin sahada aynı başarıyı göstereceğini çıkaramayız. Baseline'a göre iyileşme bu ayrımda belirgindir; genelleme iddiamızın kapsamı yine veri miktarı ve çalışma aralığıyla sınırlıdır.
 
+### Aynı RMSE neyi saklayabilir?
+
+Uygulamadaki sekiz test satırından ayrı, dört ölçümlü iki hayalî model düşün. A modeli her seferinde $+2$ kPa hata yapıyor. B modeli üç kez hatasız, bir kez $+4$ kPa fazla tahmin ediyor. **Önce tahmin et:** RMSE'ler farklı mı? İzin verilen mutlak hata en fazla $3$ kPa ise dört ölçümde hangi model sınırı aşar?
+
+<details>
+<summary>Grafiği ve hesabı aç</summary>
+
+![Ortak ölçekte iki artık grafiği: A'da her artık artı 2 kPa, B'de ilk üçü sıfır ve dördüncüsü artı 4 kPa](assets/22-ayni-rmse-farkli-hatalar.svg)
+
+Yatay eksende örnek numarası, dikey eksende tahmin eksi hedef var. Her panel aynı ölçeği kullanıyor. A'nın kareler toplamı $4\cdot2^2=16$, B'ninki $3\cdot0^2+4^2=16$. İkisinin de RMSE'si $\sqrt{16/4}=2$ kPa. A her ölçümde aynı yönde sapıyor; B ise bir kez $3$ kPa sınırını aşıyor. Hangisinin tercih edileceği görevin hata sınırına ve sistematik sapmanın maliyetine bağlı.
+
+</details>
+
 ## 9. Belirsizlik hakkında ne söyleyebiliriz?
 
 RMSE yaklaşık 3,61 kPa çıktı diye her yeni hatanın 3,61 kPa'dan küçük olacağını söyleyemeyiz. Bu değer, belirli bir test kümesindeki karesel hataların özetidir. **Kendiliğinden bir %95 tahmin aralığı oluşturmaz.**
@@ -251,6 +264,27 @@ Kodun karar sırasını incelerken şuna bak: önce eğitim ve doğrulama sonuç
 5. Testi model seçimi için kullanmış oluruz. Sonuç artık bağımsız bir son değerlendirme değildir; yeni protokol için dokunulmamış veri gerekir.
 
 </details>
+
+### Karışık tekrar: Hangi hesap, hangi karar?
+
+Denklemleri kapatıp önce kendin cevapla. Özellikle bir sayıyı değiştirirken **neyi sabit tuttuğunu** söyle.
+
+1. Yeni bir gerilim geldi ve basınç tahmini istiyoruz. Tek girdili doğrusal hesabı yaz. Yalnızca bias $+1$ kPa değişirse sonuç ne olur?
+2. Bir modelde iki hatanın büyüklüğü $1$ ve $4$ kPa. Büyük hataya daha fazla ağırlık vermek için hangi hata hesabını seçersin? Parametreyi bir sonraki adımda hangi hesap değiştirir?
+3. Üç farklı Ridge cezasından birini seçeceğiz. Ölçekleri hangi veriden öğrenir, ceza gücünü hangi veride seçer, son RMSE'yi hangi veride raporlarız?
+4. Aynı şartlarda yeni bir ölçümün gürültüsü daha fazla. Burada hangi sembolü değiştirirsin: $\lambda$, $\eta$ veya $\sigma$? Model katsayılarına daha güçlü ceza vermek için hangisini değiştirirsin?
+
+<details>
+<summary>Cevapları aç</summary>
+
+1. $\hat y=wx+b$. $w$ ve giriş sabitken tahmin her girişte $1$ kPa artar. Bu doğrudan tahmindir; nöronda aynı hesap aktivasyon öncesinde yer alabilir.
+2. Kare kaybı (tüm örnekler için MSE) büyük hatayı daha güçlü büyütür: oran $16/1$ olur; mutlak kayıpta $4/1$ olur. Gradyan inişi kullanıyorsak güncelleme kuralı parametreyi değiştirir. MSE tek başına adım atmaz.
+3. Ölçekleri eğitimden öğreniriz, adayları doğrulamada karşılaştırırız, seçilmiş modeli testte değerlendiririz.
+4. Saçılma $\sigma$ ile, katsayı cezası $\lambda$ ile değişir. $\eta$ sadece gradyan inişi gibi bir yöntemde güncellemenin adım büyüklüğüdür.
+
+</details>
+
+Sorulardan birinde takılırsan [Denklemleri hatırlama rehberinde](DENKLEMLERI-HATIRLA.md) o hesabın hangi derste ilk kurulduğunu ve nerede tekrar kullanıldığını bul.
 
 ## Bölümün kapanışı ve sonraki adım
 

@@ -1,0 +1,16 @@
+# Denklemleri hatırlama rehberi
+
+[Bölüme dön](README.md) · [Uygulama ve karışık tekrar](22-bolum-tekrari-ve-uctan-uca-uygulama.md)
+
+Bir denklemi gördüğünde önce şunu sor: **Bu hesap bir tahmin mi üretiyor, hatayı mı ölçüyor, parametreyi mi değiştiriyor?** Formüle bakmadan çalışmak için tablonun ikinci sütununu kapatıp ilk sütundaki soruya cevap ver. Sonra son sütundaki değişimin yönünü öngör.
+
+| Soru | Hesap ve kullanıldığı yer | Tek değişiklik: önce sonucu söyle |
+|---|---|---|
+| Girdiden hangi sayıyı üretiyorum? | $wx+b$: [Ders 10](../01-temeller/10-agirlik-ve-bias.md)'da nöronun ara toplamı, [Ders 14](14-dogrusal-regresyon.md)'te doğrudan regresyon tahmini. [Ders 11](../01-temeller/11-aktivasyon-fonksiyonu.md)'de aynı ara toplam farklı aktivasyonlara girer. | $w$ sabitken $b$ bir artarsa ara toplam her girişte bir artar. Aktivasyon sonrası değişim ayrıca incelenir. |
+| Tahmin ne kadar şaştı? | $r_i=\hat y_i-y_i$: işaretli artık. [Ders 15](15-kayip-fonksiyonu.md)'te mutlak değer veya kare alıp örnekler üzerinden ortalama alırız. [Ders 22](22-bolum-tekrari-ve-uctan-uca-uygulama.md)'de MSE'nin karekökü olan RMSE'yi testte, hedefle aynı birimde raporlarız. | Tek artığın işareti ters dönerse mutlak ve kare kayıp değişmez. Büyüklüğü ikiye katlanırsa o artığın kare kaybı dört katına çıkar. |
+| Parametreyi bir sonraki adımda nasıl değiştiririm? | $\theta_{\text{yeni}}=\theta-\eta\,\nabla L(\theta)$: [Ders 16](16-gradyan-inisi.md)'daki gradyan inişi. $\theta$ parametreler, $\nabla L$ kaybın gradyanı. | Aynı noktada ve aynı gradyanda $\eta$ iki katına çıkarsa adım iki kat uzar. Sonraki kaybın mutlaka azalacağı sonucu çıkmaz. |
+| Çok sayıda girdinin tahminini tek seferde nasıl yazarım? | $\hat{\mathbf y}=\tilde{\mathbf X}\boldsymbol\theta$: [Ders 18](18-cok-girdili-regresyon-ve-matrisler.md)'de her satır bir örnek, eklenen birler sütunu bias için. [Ders 19](19-matrislerle-en-kucuk-kareler.md)'da aynı matris çözümün tek olup olmadığını da belirler. | Sıcaklık katsayısını değiştirince etkisi sıcaklık sütunuyla çarpılır. Bir sütun diğerinin katıysa aynı ilişkiyi koruyan yeni satırlar bu iki etkiyi ayırmaz. |
+| Katsayıları daha küçük tutmaya nasıl teşvik ederim? | Ridge'de veri kaybına $\frac{\lambda}{2}\sum_j w_j^2$ ekleriz; toplam yalnızca cezalandırılan ağırlıkları içerir. [Ders 20](20-olcekleme-ve-duzenlilestirme.md)'de Ridge ve Lasso, [Ders 22](22-bolum-tekrari-ve-uctan-uca-uygulama.md)'de aday seçimi. | Aynı katsayılarda $\lambda$ artınca cezanın ağırlığı artar; tahmin değişmez. Yeniden eğitilen modelin doğrulama hatası tek bir yönde gitmek zorunda değildir. |
+| Aynı girdide ölçümler neden saçılıyor? | $Y=f(x)+\varepsilon$: [Ders 21](21-olasiliksal-yorum-ve-belirsizlik.md)'de $f(x)$ modelin ortalama tahmini, $\varepsilon$ ölçümün rastgele sapması ve $\sigma$ bu sapmanın standart sapması. | Ortalama modeli sabitken $\sigma$ ikiye katlanırsa gürültü daha geniş saçılır; varyans dört katına çıkar. |
+
+Dört sembolü görevleriyle hatırla: **eğim** $w$ tahmini, **öğrenme hızı** $\eta$ adımı, **ceza gücü** $\lambda$ eğitim amacını, **gürültü ölçeği** $\sigma$ ise olasılık modelini değiştirir. Bu dördüne aynı soruyu sor: *Veri ve mevcut model sabitken bu sayıyı değiştirirsem ne hemen değişir, ne ancak yeniden eğitimden sonra değişebilir?*
